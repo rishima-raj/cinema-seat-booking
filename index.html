@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinema Seat Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Cinema Seat Booking</h1>
+    <p>Select your preferred seats</p>
+
+    <div class="screen">SCREEN</div>
+
+    <div class="legend">
+        <span class="premium">Premium ₹300</span>
+        <span class="executive">Executive ₹200</span>
+        <span class="regular">Regular ₹100</span>
+        <span class="occupied">Occupied</span>
+        <span class="selected">Selected</span>
+    </div>
+
+    <div id="seat-container"></div>
+
+    <div class="summary">
+        <p>Selected Seats: <span id="count">0</span></p>
+        <p>Total Amount: ₹<span id="total">0</span></p>
+        <button onclick="bookSeats()">Book Now</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
